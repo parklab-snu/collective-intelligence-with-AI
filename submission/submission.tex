@@ -128,13 +128,15 @@ However, across all incentives we considered, the group fails to make accurate p
 Rewarding predictions made both before and after consulting AI can restore near-perfect collective accuracy in both settings.
 Our results suggest that high collective accuracy of a group that rely on AI assistants can mask a decline in the group’s ability to make accurate predictions on its own.
 
-\section*{Significance Statement}
+\section*{Author summary}
 
 The rapid development of artificial intelligence (AI) has raised questions about its impact on human collective intelligence, which refers the ability of a group to solve complex problems better than its individual members.
-Here, we used mathematical models to assess how the group's ability to predict an outcome changes when individuals can consult AI and learn from peers.
-We found that reliance on AI assistants can prevent the group from making accurate predictions by limiting diversity or propagating AI bias.
+Here, we used mathematical models to assess how the group's ability to predict an outcome changes when individuals can consult AI and learn from better-performing peers.
+We found that reliance on AI assistants can prevent the group from making accurate predictions by limiting the diversity of individual interests or propagating AI bias.
 Maintaining collective intelligence with AI therefore requires rewarding both minority expertise and contributions that help correct the group’s errors.
-An additional reward for predictions made before consulting AI helps the group retain its ability to predict accurately on its own.
+However, even when the group makes highly accurate predictions with AI, it may struggle to do so on its own.
+An additional reward for predictions made before consulting AI can help the group retain its unaided predictive ability.
+Overall, our analyses highlight the importance of carefully designing reward structures to promote collective intelligence as AI adoption becomes more common in our society.
 
 \pagebreak
 
@@ -173,7 +175,7 @@ Hereafter, we say that CI emerges when the collective accuracy reaches a near-pe
 \caption{
 \textbf{A schematic diagram of the model for individual and collective prediction in the presence of AI assistants.}
 (A) The prediction target is modeled as a linear combination of causal factors, $X_1, X_2, \dots, X_M$: $Y = \alpha_0 + \sum_{i=1}^M \alpha_i X_i$.
-(B) Each player is characterized by three strategies: interest $e_A$, belief $c_A$, and reliance on AI $\beta_A$, where where $e_A\in\{0,\ldots,M\}$ and $X_0=1$.
+(B) Each player is characterized by three strategies: interest $e_A$, belief $c_A$, and reliance on AI $\beta_A$, where $e_A\in\{0,\ldots,M\}$ and $X_0=1$.
 Players make predictions based on their interests and beliefs and subsequently revise them with AI assistance.
 We consider two types of AI, Chatbot AI and Omniscient AI, which differ in the amount of information available for generating predictions.
 Chatbot AI makes predictions based on user's interest: $Y_A^{\mathrm{AI}} = \alpha_{e_A} X_{e_A} + b_{e_A} + \epsilon_A$.
@@ -512,7 +514,7 @@ Collective bias and collective variance constitute the bias--variance decomposit
 Collective accuracy is normalized relative to the baseline prediction $\alpha_0$. 
 A negative value indicates that the collective prediction performs worse than the baseline. 
 Counterfactual collective accuracy is evaluated by setting $\beta_A=0$ while retaining the evolved interests and beliefs of the AI-assisted population. 
-In calculating interest diversity, we use the convention that $\rho_i\ln\rho_i=0$ when $\rho_i=0$ (Table~\ref{tab:evaluation_metrics}).
+In calculating interest diversity, we use the convention that $\rho_i\ln\rho_i=0$ when $\rho_i=0$ (Table~S1).
 
 \section*{Acknowledgments}
 
